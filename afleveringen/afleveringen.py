@@ -355,7 +355,7 @@ REPL = {
  # aflevering 3
  (2, 'Caesar'): ACT('Welke Britse koning werd op 6 mei 2023 in Westminster Abbey gekroond, ruim acht maanden nadat hij zijn moeder was opgevolgd?',
       'Charles', ['charles iii', 'karel', 'karel iii', 'koning charles'], p=False, d=1, z='Het Aanzien van 2023 op 6 mei', x='Charles III; zijn vrouw Camilla werd tegelijk tot koningin gekroond.'),
- (2, 'Spielberg'): ACT('Welke Conservatieve politicus werd in oktober 2022 de eerste Britse premier van Indiase afkomst, en verloor in juli 2024 de verkiezingen van Keir Starmer?',
+ (2, 'Spielberg'): ACT('Welke Conservatieve politicus werd in oktober 2022 de eerste Britse premier van Indiase afkomst, en verloor in juli 2024 de verkiezingen van Labour?',
       'Sunak', ['rishi sunak'], d=1, z='Het Aanzien van 2022 (oktober) of 2024 (juli)', x='Rishi Sunak was eerder minister van Financiën onder Boris Johnson.'),
  # aflevering 4
  (3, 'Waterloo'): ACT('Welke partijleider won met zijn partij op 22 november 2023 onverwacht de Tweede Kamerverkiezingen, met 37 zetels?',
@@ -976,7 +976,7 @@ AFL.append(dict(w='STUDEERKAMER', s=1, qs=[
       'Madeleine McCann', ['mccann', 'maddie mccann', 'maddie'], p=False, b=[AANZ, LAPTOP],
       z='Het Aanzien van 2007 (mei), of de laptop op Portugal',
       x='Echte vraag uit de uitzending van 10 oktober 2025. Het team wist het toen (uit het hoofd).'),
-    Q('Taal', 1, 'Iedereen kent het wel: je piekert lang over een probleem, en ineens zie je de oplossing. Het bekendste voorbeeld is Archimedes, die volgens de overlevering in bad zat toen hij de wet over de opwaartse kracht op een voorwerp in een vloeistof bedacht, en "Eureka!" riep. Voor zo\'n moment van plotseling inzicht gebruiken we een uitdrukking die aan het Duits is ontleend. Welke?',
+    Q('Taal', 1, "Iedereen kent het wel: je piekert lang over een probleem, en ineens zie je de oplossing, zoals een stripfiguur bij wie plotseling een lampje boven het hoofd gaat branden. Voor zo'n moment van plotseling inzicht gebruiken we een uitdrukking die aan het Duits is ontleend. Welke?",
       'Aha-erlebnis', ['aha erlebnis', 'ahaerlebnis', 'aha-ervaring', 'aha-moment'], p=False, b=[VD],
       z='Van Dale op inzicht',
       x='Echte vraag uit de uitzending van 10 oktober 2025. Het team wist het toen (uit het hoofd).'),
