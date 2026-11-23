@@ -402,7 +402,7 @@ for (i, a), new in MUZ.items():
 # ================= Afleveringen 6 t/m 10 (iets moeilijker) =================
 AFL.append(dict(w='ZWEMBADWATER', qs=[
     Q('Natuur', 2,
-      'Welke grote, geheel witte reiger met een gele snavel in de winter en zwarte poten heet in het Latijn Ardea alba? Tot in de jaren zeventig was hij in Nederland een zeldzame gast; nu staat hij in elk weiland.',
+      'Welke grote, geheel witte vogel met een lange hals, een gele snavel in de winter en zwarte poten heet in het Latijn Ardea alba? Tot in de jaren zeventig was hij in Nederland een zeldzame gast; nu staat hij in elk weiland.',
       'Zilverreiger', ['grote zilverreiger', 'zilverreigers'],
       b=[VOG], z='Register achterin de vogelgids, op Ardea alba',
       x='Hij is veel groter dan de kleine zilverreiger, die gele "sloffen" aan zijn voeten heeft.'),
@@ -481,7 +481,7 @@ AFL.append(dict(w='VULPENHOUDER', qs=[
       b=[AANZ, JB, LAPTOP], z='Het Aanzien van 2023 (mei), of de laptop op Kılıçdaroğlu',
       x='Recep Tayyip Erdoğan was eerder burgemeester van Istanbul.'),
     Q('Natuur', 3,
-      'Welke grijsbruine schemervogel van heidevelden, Caprimulgus europaeus, laat op zomeravonden een langgerekt, snorrend geluid horen en heette in de volksmond "geitenmelker", omdat hij \'s nachts melk uit geiten zou drinken?',
+      'Welke grijsbruine schemervogel van heidevelden, Caprimulgus europaeus, laat op zomeravonden een langgerekt, snorrend geluid horen en heette in de volksmond "geitenmelker", omdat hij in het donker melk uit geiten zou drinken?',
       'Nachtzwaluw', ['nachtzwaluwen'],
       b=[VOG], z='Register achterin de vogelgids, op Caprimulgus',
       x='Hij is geen familie van de gewone zwaluwen; hij vangt nachtvlinders in de vlucht.'),
@@ -566,7 +566,7 @@ AFL.append(dict(w='GROENTEKRAAM', qs=[
       b=[AANZ, JB, LAPTOP], z='Het Aanzien van 2022 (juli), of de laptop op Nara',
       x='Shinzo Abe (1954-2022); zijn economisch beleid heette "Abenomics".'),
     Q('Geschiedenis', 2,
-      'Welke Turkse officier, held van de slag bij Gallipoli in 1915, riep in 1923 de Republiek Turkije uit, verving het Arabische schrift door het Latijnse en kreeg in 1934 van het parlement een achternaam die "vader der Turken" betekent?',
+      'Welke Turkse officier, held van de slag bij Gallipoli in 1915, riep in 1923 de Republiek Turkije uit, verving het Arabische schrift door het Latijnse en kreeg in 1934 van het parlement een eervolle achternaam?',
       'Atatürk', ['ataturk', 'mustafa kemal ataturk', 'kemal ataturk'], p=True,
       b=[K20, WP], z='Kroniek van de 20e Eeuw op 1923, of Winkler Prins op Gallipoli',
       x='Mustafa Kemal Atatürk (1881-1938).'),
@@ -678,12 +678,12 @@ AFL.append(dict(w='KERSTKRANSJE', qs=[
       b=[MED], z='Medische Encyclopedie op slagader of linkerkamer',
       x='Een verwijding van deze slagader heet een aneurysma.'),
     Q('Natuur', 3,
-      'Welke zilverspar uit de Kaukasus is de meest verkochte kerstboom van Europa, omdat zijn zachte, glanzende naalden niet prikken en veel langer blijven zitten dan bij de fijnspar?',
+      'Welke naaldboom uit de Kaukasus is de meest verkochte kerstboom van Europa, omdat zijn zachte, glanzende naalden niet prikken en veel langer blijven zitten dan bij de gewone kerstboom?',
       'Nordmannspar', ['nordmanspar', 'nordmann', 'nordmannden', 'nordmanden', 'kaukasische zilverspar'],
-      b=[FLORA, NAT], z='Register van een natuurgids, op zilverspar of Kaukasus',
-      x='Abies nordmanniana, genoemd naar de Finse bioloog Alexander von Nordmann.'),
+      b=[FLORA, NAT], z='Register achterin de Heukels, op Kaukasus',
+      x='Genoemd naar de Finse bioloog Alexander von Nordmann; een zilverspar, net als de kerstboom van de Kaukasus.'),
     Q('Sport', 2,
-      'Bij welke wintersport wordt rond de jaarwisseling het Vierschansentoernooi gehouden, met wedstrijden in Oberstdorf, Garmisch-Partenkirchen, Innsbruck en Bischofshofen?',
+      'Bij welke wintersport wordt rond de jaarwisseling een beroemd toernooi gehouden met wedstrijden in Oberstdorf, Garmisch-Partenkirchen, Innsbruck en Bischofshofen, waarbij de deelnemers zo ver mogelijk door de lucht zweven?',
       'Schansspringen', ['skispringen', 'schanspringen'],
       b=[WP, AANZ], z='Winkler Prins op Oberstdorf of Bischofshofen',
       x='In Garmisch-Partenkirchen wordt traditioneel op nieuwjaarsdag gesprongen.'),
@@ -755,7 +755,7 @@ AFL.append(dict(w='BROODROOSTER', s=1, qs=[
       'Strippen', ['strip', 'de vliezen strippen', 'stripping'], p=False, b=[MED, VD],
       z='Medische Encyclopedie op bevalling of prostaglandine',
       x='Echte vraag uit de uitzending van 15 mei 2026. Het team had hem toen fout (uit het hoofd).'),
-    Q('Wetenschap', 2, 'De Engelse wiskundige William Oughtred vond in 1621 een instrument uit waarmee je onder meer kunt vermenigvuldigen, delen en worteltrekken. Het bestaat uit twee langs elkaar schuivende delen met schaalverdelingen. Dankzij deze vinding konden ingewikkelde bouwwerken worden berekend, zoals de bogen van de Golden Gate Bridge en de Hooverdam. Zelfs bij de Apollo-maanmissies ging dit handzame en betrouwbare instrument voor de zekerheid mee. Hoe heet het?',
+    Q('Wetenschap', 2, 'De Engelse wiskundige William Oughtred vond in 1621 een instrument uit waarmee je onder meer kunt vermenigvuldigen, delen en worteltrekken. Het bestaat uit twee langs elkaar schuivende delen met schaalverdelingen. Dankzij deze vinding konden ingewikkelde bouwwerken worden ontworpen, zoals de bogen van de Golden Gate Bridge en de Hooverdam. Zelfs bij de Apollo-maanmissies ging dit handzame en betrouwbare instrument voor de zekerheid mee. Hoe heet het?',
       'Rekenlineaal', ['rekenliniaal', 'rekenlat', 'schuifliniaal', 'schuiflineaal'], p=False, b=[U1001, WP],
       z='1001 Uitvindingen op 1621, of Winkler Prins op Oughtred',
       x='Echte vraag uit de uitzending van 13 februari 2026. Het team wist het toen (uit het hoofd).'),
@@ -776,7 +776,7 @@ AFL.append(dict(w='BROODROOSTER', s=1, qs=[
       z='Medische Encyclopedie op kanker',
       x='Echte vraag uit de uitzending van 8 mei 2026. Het team wist het toen (uit het hoofd).'),
     PS('ECHTPAAR'),
-    Q('Natuur', 1, 'Lemur catta is een halfaap van Madagaskar die vooral vruchten en bladeren van de tamarinde eet. De dieren leven in groepen waarin de vrouwtjes de baas zijn. Ze bakenen hun territorium af met geurvlaggen uit hun anaalklieren en communiceren met ruim twintig verschillende geluiden, van geklik en gejammer tot blaffen en gillen, samen met gezichtsuitdrukkingen en allerlei lichaamstaal. Hoe noemen we deze halfaap, die genoemd is naar zijn zwart-wit geringde staart?',
+    Q('Natuur', 1, 'Lemur catta is een halfaap van Madagaskar die vooral vruchten en bladeren van de tamarinde eet. De dieren leven in groepen waarin de vrouwtjes de baas zijn. Ze bakenen hun territorium af met geurvlaggen uit hun anaalklieren en communiceren met ruim twintig verschillende geluiden, van geklik en gejammer tot blaffen en gillen, samen met gezichtsuitdrukkingen en allerlei lichaamstaal. Hoe noemen we deze halfaap?',
       'Ringstaartmaki', ["ringstaartmaki's", 'ringstaartlemur', 'ringstaartmakis'], p=False, b=[NAT, WP],
       z='Register van een natuurgids, op Lemur catta, of Winkler Prins op Madagaskar',
       x='Echte vraag uit de uitzending van 29 mei 2026. Het team wist het toen (uit het hoofd).'),
@@ -959,7 +959,7 @@ AFL.append(dict(w='STUDEERKAMER', s=1, qs=[
       'Efedrine', ['ephedrine', 'ephedra', 'efedra'], p=False, b=[MED, WP],
       z='Medische Encyclopedie op astma of hooikoorts',
       x='Echte vraag uit de uitzending van 28 februari 2025. Het team wist het toen (na opzoeken).'),
-    Q('Wetenschap', 1, 'Goud, zilver en platina zijn metalen die nauwelijks reageren met zuurstof of andere stoffen. Daardoor roesten ze niet en behouden ze hun glans. Ze zijn dus heel duurzaam en worden daarom ook voor sieraden gebruikt. Omdat ze maar in kleine hoeveelheden voorkomen, zijn ze al eeuwenlang veel waard. Onder welke naam kennen we deze groep kostbare metalen?',
+    Q('Wetenschap', 1, 'Goud, zilver en platina zijn elementen die nauwelijks reageren met zuurstof of andere stoffen. Daardoor roesten ze niet en behouden ze hun glans. Ze zijn dus heel duurzaam en worden daarom ook voor sieraden gebruikt. Omdat ze maar in kleine hoeveelheden voorkomen, zijn ze al eeuwenlang veel waard. Onder welke naam kennen we deze groep kostbare elementen?',
       'Edelmetalen', ['edelmetaal', 'edele metalen'], p=False, b=[WP, VD],
       z='Winkler Prins op platina',
       x='Echte vraag uit de uitzending van 20 februari 2026. Het team wist het toen (uit het hoofd).'),
@@ -995,7 +995,7 @@ AFL.append(dict(w='LANDINGSBAAN', s=1, qs=[
       'Indian summer', ['indian summer'], p=False, b=[VD],
       z='Van Dale op oudewijvenzomer',
       x='Echte vraag uit de uitzending van 3 april 2026. Het team wist het toen (uit het hoofd).'),
-    Q('Geografie', 2, 'Op de grens van Kazachstan en Oezbekistan ligt een meer dat ooit een van de grootste binnenmeren ter wereld was. In de jaren zestig besloten de Sovjetautoriteiten het rivierwater dat erin stroomde te gebruiken voor de katoenteelt. Het meer viel steeds verder droog en de vissen stierven. Vanaf 2005 werden met steun van de Wereldbank maatregelen genomen om deze milieuramp te keren; dankzij onder meer een dam staat er in het noordelijke deel nu weer water. Hoe heet dit meer?',
+    Q('Geografie', 2, 'Op de grens van Kazachstan en Oezbekistan ligt een binnenzee die ooit tot de grootste binnenwateren ter wereld behoorde. In de jaren zestig besloten de Sovjetautoriteiten het rivierwater dat erin stroomde te gebruiken voor de katoenteelt. Het water viel steeds verder droog en de vissen stierven. Vanaf 2005 werden met steun van de Wereldbank maatregelen genomen om deze milieuramp te keren; dankzij onder meer een dam staat er in het noordelijke deel nu weer water. Hoe heet dit water?',
       'Aralmeer', ['aral', 'aralzee', 'aral meer'], p=False, b=[BOS, WP],
       z='Bosatlas: register op Kazachstan of Oezbekistan',
       x='Echte vraag uit de uitzending van 21 november 2025. Het team had hem toen fout (uit het hoofd).'),
@@ -1091,7 +1091,7 @@ AFL.append(dict(w='HALSSLAGADER', s=1, qs=[
       'Gordelroos', [], p=False, b=[MED],
       z='Medische Encyclopedie op herpes zoster of waterpokken',
       x='Echte vraag uit de uitzending van 10 april 2026. Het team wist het toen (uit het hoofd).'),
-    Q('Geschiedenis', 3, 'Begin twintigste eeuw verplaatste de Groningse rubberfabrikant Dirk Frans Wilhelmi zijn fabriek van Hoogezand naar het Gelderse Doorwerth. Om zijn werknemers te huisvesten liet hij de jonge architect Jan Rothuizen een dorp bij de fabriek ontwerpen, met woningen onder rieten kappen voor de arbeiders en luxere huizen voor het hogere personeel. Ook de fabriek profiteerde: werknemers waren snel oproepbaar en konden goed in de gaten worden gehouden. Na de fusie met concurrent Vredestein in 1962 ging het bergafwaarts en in 1979 sloot de fabriek. Hoe heet dit dorp, dat nu deel uitmaakt van de gemeente Renkum?',
+    Q('Geschiedenis', 3, 'Begin twintigste eeuw verplaatste de Groningse rubberfabrikant Dirk Frans Wilhelmi zijn fabriek van Hoogezand naar het Gelderse Doorwerth. Om zijn werknemers te huisvesten liet hij de jonge architect Jan Rothuizen een woonwijk bij de fabriek ontwerpen, met woningen onder rieten kappen voor de arbeiders en luxere huizen voor het hogere personeel. Ook de fabriek profiteerde: de werknemers woonden dichtbij, waren snel oproepbaar en konden goed in de gaten worden gehouden. Na de fusie met concurrent Vredestein in 1962 ging het bergafwaarts en in 1979 sloot de fabriek. Hoe heet deze arbeidersnederzetting, die nu deel uitmaakt van de gemeente Renkum?',
       'Heveadorp', ['hevea dorp', 'hevea'], p=False, b=[KN, WP],
       z='Winkler Prins op Doorwerth of op Renkum',
       x='Echte vraag uit de uitzending van 20 februari 2026. Het team wist het toen (na opzoeken).'),
@@ -1160,7 +1160,7 @@ AFL.append(dict(w='BANKREKENING', s=1, qs=[
       'Nijlgans', ['nijlganzen', 'nijl gans'], p=False, b=[VOG],
       z='Register achterin de vogelgids, op Alopochen',
       x='Echte vraag uit de uitzending van 20 februari 2026. Het team wist het toen (uit het hoofd).'),
-    Q('Wetenschap', 2, 'Het fotograferen van objecten aan de nachtelijke hemel is een apart genre binnen de fotografie. Het is niet alleen voor mensen met telescopen: met eenvoudige middelen kom je al een heel eind. Met een camera op een statief kun je bijvoorbeeld de Melkweg of de maan vastleggen, en met complexere apparatuur ook verder weg gelegen planeten of sterrenstelsels. Hoe heet de fotografie van objecten in de ruimte?',
+    Q('Wetenschap', 2, 'Het vastleggen van objecten aan de nachtelijke hemel op de gevoelige plaat is een apart genre. Het is niet alleen voor mensen met telescopen: met eenvoudige middelen kom je al een heel eind. Met een camera op een statief kun je bijvoorbeeld de Melkweg of de maan vastleggen, en met complexere apparatuur ook verder weg gelegen planeten of sterrenstelsels. Hoe heet dit genre?',
       'Astrofotografie', ['astrofoto'], p=False, b=[POP, VD],
       z='Het Astronomieboek of Van Dale op Melkweg',
       x='Echte vraag uit de uitzending van 14 maart 2025. Het team wist het toen (na opzoeken).'),
@@ -1206,7 +1206,7 @@ def _n(s): return _re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFD', s.lower(
 # Korte woorden (< 4 letters, zoals lidwoorden) tellen niet; woorden t/m 5 letters moeten heel voorkomen, langere voor 60% (minstens 5 letters). Toegestane uitzonderingen staan in OK_HIT.
 OK_HIT = {('Andersen', 'ander'), ('Andersen', 'nders'), ('Andersen', 'derse'),
           ('Kim Putters', 'tters'), ('Annie Oakley', 'annie'), ('Artsen zonder Grenzen', 'onder'), ('Neeltje Jans', 'eltje'),
-          ('Edelmetalen', 'metalen'), ('Astrofotografie', 'fotografi'), ('Astrofotografie', 'otografie')}  # 'anders', 'andere': gewone woorden
+          }  # 'anders', 'andere': gewone woorden
 def leaks(E):
     out = []
     for k, q in enumerate(E['qs']):
@@ -1230,6 +1230,38 @@ def tip_buiten_vraag(q):
     vraag = _n(q['q'])
     return [w for w in _n(q.get('z') or '').split() if len(w) > 1 and w not in BOEKWOORDEN and w not in TIPWOORDEN and w[:5] not in vraag]
 
+# Husselen: de volgorde van de vragen mag het 12-letterwoord niet verraden.
+# Vraag 12 (muziek) blijft op zijn plek; de puzzel komt ergens in het midden (vraag 4 t/m 9).
+# Eisen: geen twee opeenvolgende vragen waarvan de letters in het woord ook naast elkaar staan
+# (in dezelfde volgorde als in het woord), en vraag 1 begint niet met de eerste letter van het woord.
+import random as _random
+def _paren(T):
+    return {(T[k], T[k + 1]) for k in range(len(T) - 1)}
+def goed_gehusseld(A):
+    T = tiles(A['w']); L = [letter(q) for q in A['qs']]; P = _paren(T)
+    return L[0] != T[0] and not any((L[k], L[k + 1]) in P for k in range(11))
+def _omgekeerd(A):
+    # aantal buren die in het woord in omgekeerde volgorde naast elkaar staan (minder erg, maar liefst ook weinig)
+    T = tiles(A['w']); L = [letter(q) for q in A['qs']]; P = {(T[k + 1], T[k]) for k in range(len(T) - 1)}
+    return sum((L[k], L[k + 1]) in P for k in range(11))
+def hussel(A):
+    rnd = _random.Random(A['w'])
+    muz = A['qs'][-1]; puz = [q for q in A['qs'][:-1] if q.get('type')]; rest = [q for q in A['qs'][:-1] if not q.get('type')]
+    best = None
+    for _ in range(20000):
+        rnd.shuffle(rest); qs = rest[:]
+        for p in puz: qs.insert(rnd.randint(3, 8), p)
+        A['qs'] = qs + [muz]
+        if goed_gehusseld(A):
+            c = _omgekeerd(A)
+            if best is None or c < best[0]: best = (c, A['qs'][:])
+            if c == 0: break
+    if best is None: raise SystemExit('kan ' + A['w'] + ' niet husselen')
+    A['qs'] = best[1]
+for A in AFL:
+    hussel(A)
+
+
 ok = True
 for i, A in enumerate(AFL, 1):
     assert len(A['qs']) == 12, (i, len(A['qs']))
@@ -1238,6 +1270,8 @@ for i, A in enumerate(AFL, 1):
         print('FOUT', i, A['w'], ''.join(ls)); ok = False
     for q in A['qs']:
         q['L'] = letter(q)
+    if not goed_gehusseld(A):
+        print('SLECHT GEHUSSELD', i, A['w']); ok = False
     for l in leaks(A):
         print('ANTWOORD IN VRAAG', i, l); ok = False
     for q in A['qs']:
