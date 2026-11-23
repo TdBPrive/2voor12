@@ -80,7 +80,8 @@ Op het beginscherm staan vier oefenspellen:
 Bij de paardensprong en de taartpuzzel kies je met *Richting* of je willekeurig, alleen met de klok mee of alleen tegen de klok in oefent.
 
 Met *Alleen woorden uit de uitzendingen* oefen je alleen met woorden die echt in 2 voor 12 voorkwamen
-(45 paardensprongen, 37 taartpuzzels, 86 twaalfletterwoorden); anders komen er extra woorden bij.
+(45 paardensprongen, 37 taartpuzzels, 86 twaalfletterwoorden); anders komen er extra woorden bij
+(in totaal 539 paardensprongen en 567 taartpuzzels).
 
 ## Bediening
 
