@@ -56,6 +56,8 @@ In de keuzelijst staan twee groepen: **Nieuwe vragen** (Aflevering 1-10, zelf ge
 2. **Opzoekstraat** – daarna komen de bewaarde vragen én de antwoorden met *twijfel* één voor één terug. Bij een twijfel staat jullie antwoord al ingevuld: zoek het op en pas het aan, of kies *Houd ons antwoord*. Pas hier zie je in welke boeken het antwoord staat. Vraag herlezen en het boek pakken is gratis: de klok loopt alleen tussen **Start** en **Stop** (er klinkt een bel bij Stop). Opzoeken kost €1 per 2 seconden. Een puzzel heeft in de antwoordfase 30 seconden; lukt het niet, dan gaat hij vanzelf naar de opzoekstraat. Daar loopt de klok meteen.
 3. **12-letterwoord** – begint vanzelf, met 2 minuten. Tik een letter aan om hem te kopen (€10).
 
+Elke gespeelde aflevering wordt bewaard (de laatste 60, in je browser). Onder *Aflevering spelen* staat het overzicht **Eerdere resultaten**: tik op een regel om het eindscherm terug te lezen. Daar zie je ook in welke volgorde je de letters van het 12-letterwoord kocht (genummerd bij de letters, plus een lijstje met per aankoop de vraag, de plek in het woord en het moment), en welke woorden je eerder fout probeerde.
+
 Na afloop zie je (tik op een regel om de hele vraag open te klappen) de eindscore (€500 − opzoeken − letters + €10 per goed antwoord uit je hoofd + bonus), de tijden en per vraag het juiste antwoord. Rekent de computer een goed antwoord fout (andere spelling), tik dan op de regel.
 
 ## Puzzels oefenen
