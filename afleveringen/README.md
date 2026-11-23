@@ -6,4 +6,6 @@
 - de zoektip gebruikt alleen zoekwoorden die ook in de vraag staan (Latijnse namen uit de vraag mogen dus);
 - het antwoord, of een groot deel ervan, staat niet in de vraag, niet in de zoektip en niet in een andere vraag van dezelfde aflevering.
 
+De afleveringen met `s=1` zijn *samengesteld*: echte vragen uit de uitzendingen (S25-S26), met de tekst zoals de presentator hem voorlas (licht opgeschoond), opnieuw gecombineerd tot nieuwe 12-letterwoorden. Elke vraag komt één keer voor; de x-regel noemt de uitzenddatum.
+
 `python3 afleveringen.py` schrijft `afleveringen.json`; die inhoud staat in `index.html` in het blok `aflData`.
