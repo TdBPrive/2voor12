@@ -75,9 +75,10 @@ Op het beginscherm staan vier oefenspellen:
 
 - **Uitzendingen naspelen** – de 87 echte 12-letterwoorden uit S25-S26, met precies de letters die het team had, op de plek van de vraag
   (ook foute letters; een streepje = geen antwoord). Tik een vakje aan om die letter te kopen: goed antwoord = de letter op zijn plek, fout = een streepje.
-  Na afloop zie je welke antwoorden fout waren, hoeveel letters het team in de uitzending kocht en of ze het woord raadden.
+  Na afloop zie je welke antwoorden fout waren, hoeveel letters het team in de uitzending kocht, welke en in welke volgorde
+  (naast jouw eigen volgorde), en of ze het woord raadden. De volgorde staat in `roundsData` als `v` (vraagnummers, vanaf 0).
   Kies bij *Ronde* een vaste ronde of *Willekeurig* (eerst de rondes die je nog niet gespeeld hebt).
-  De gekochte letters zijn geteld uit de transcripties; bij een paar rondes kan dat er één naast zitten.
+  De gekochte letters en hun volgorde zijn uit de transcripties gehaald; bij een paar rommelige rondes kan er één naast zitten.
 
 Bij de paardensprong en de taartpuzzel kies je met *Richting* of je willekeurig, alleen met de klok mee of alleen tegen de klok in oefent.
 
