@@ -9,4 +9,6 @@
 
 De afleveringen met `s=1` zijn *samengesteld*: echte vragen uit de uitzendingen (S25-S26), met de tekst zoals de presentator hem voorlas (licht opgeschoond), opnieuw gecombineerd tot nieuwe 12-letterwoorden. Elke vraag komt één keer voor; de x-regel noemt de uitzenddatum.
 
+Afleveringen met een titel `t` (zoals *Eigen huis in puin special*) zijn *eigen afleveringen*: een eigen thema, een vaste volgorde (`vast=1`, wel gecontroleerd op husselen), zonder puzzel of muziekvraag. Een vraag kan een plaatje hebben (`img`, bijvoorbeeld `img/torxkop.svg`).
+
 `python3 afleveringen.py` schrijft `afleveringen.json`; die inhoud staat in `index.html` in het blok `aflData`.

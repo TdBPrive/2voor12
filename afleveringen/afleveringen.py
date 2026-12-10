@@ -1178,8 +1178,54 @@ AFL.append(dict(w='BANKREKENING', s=1, qs=[
       x='Echte vraag uit de uitzending van 1 mei 2026. Het team wist het toen (na opzoeken).'),
 ]))
 
+# ---------------- Eigen afleveringen (t = titel, vaste volgorde, geen puzzel/muziekvraag) ----------------
+KL = 'Klussen'
+def QI(img, *a, **k):
+    q = Q(*a, **k); q['img'] = img; return q
+
+AFL.append(dict(w='STEIGERPLANK', t='Eigen huis in puin special', vast=1, qs=[
+    QI('img/torxkop.svg', KL, 1,
+       'We laten u een plaatje zien van een schroef. De kop heeft geen kruis of streep, maar een uitsparing in de vorm van een ster met zes punten. Daardoor glijdt de bit er minder snel uit. Welk type schroef is dit?',
+       'Torx', ['torxschroef', 'torx-schroef', 'torxschroeven'], b=[LAPTOP], z='Laptop op schroef met zes punten',
+       x='Torx werd in 1967 bedacht door het Amerikaanse bedrijf Camcar Textron.'),
+    Q(KL, 1, 'Voordat er een raam of buitendeur in een huis kan, moet er eerst een houten of kunststof raamwerk in de muur komen. Daarin hangen of zitten de ramen en deuren vast. Hoe heet dit raamwerk?',
+      'Kozijn', ['kozijnen', 'raamkozijn', 'deurkozijn', 'buitenkozijn'], b=[VD, WP], z='Grote Van Dale op raamwerk',
+      x='Het woord komt van het Franse coussin (kussen).'),
+    Q(KL, 2, 'Veel Nederlandse huizen hebben buitenmuren met twee lagen baksteen en een luchtlaag ertussen. Die luchtlaag houdt vocht tegen en wordt tegenwoordig vaak geïsoleerd. Hoe heet zo\'n muur?',
+      'Spouwmuur', ['spouwmuren', 'spouw'], b=[VD, WP], z='Winkler Prins op muur of baksteen',
+      x='Na 1920 werd de spouwmuur in Nederland de gewone manier van bouwen.'),
+    Q(KL, 3, 'Stel, je wilt in een oud huis met een houten vloer een nieuw trapgat maken. Daarvoor moet je een paar vloerbalken doorzagen. Die losse balkeinden hangen dan in de lucht en moeten worden opgevangen door een dwarsbalk, die op zijn beurt aan de doorlopende balken ernaast vastzit. Ditzelfde zie je rond een schoorsteen die door de vloer gaat. Hoe heet deze constructie van balken rond zo\'n opening in een balklaag?',
+      'Raveling', ['raveel', 'raveelbalk', 'raveelwerk', 'ravelingen'], b=[VD, WP], z='Grote Van Dale op trapgat of balklaag',
+      x='De dwarsbalk zelf heet de raveelbalk.'),
+    Q(KL, 1, 'In een stopcontact of lichtpunt zitten meestal drie draden. De draad met geel-groene strepen is een veiligheidsdraad die stroom afvoert als er iets misgaat. Hoe heet deze draad?',
+      'Aarde', ['aardedraad', 'aarddraad', 'aardleiding', 'randaarde'], b=[WP, LAPTOP], z='Winkler Prins op stopcontact',
+      x='Een stopcontact met aarde heet ook wel een randaardestopcontact.'),
+    Q(KL, 2, 'Er is een soort lijm of hars die je pas gebruikt nadat je twee componenten hebt gemengd: de hars en de harder. Daarna wordt hij keihard. Hij wordt ook gebruikt voor tafels met een glanzende gietlaag. Hoe heet dit materiaal?',
+      'Epoxy', ['epoxyhars', 'epoxylijm', 'epoxie', 'epoxyhars'], b=[WP, LAPTOP], z='Winkler Prins op hars of lijm',
+      x='Ook tweecomponentenlijm genoemd.'),
+    Q(KL, 1, 'We blijven nog even bij het stopcontact. Daar zit ook een bruine draad, de fase, en daarnaast een blauwe draad. Hoe heet die blauwe draad?',
+      'Nul', ['nuldraad', 'nulleider', 'neutraal'], b=[WP, LAPTOP], z='Laptop op stopcontact of fase',
+      x='Vroeger was de nuldraad soms zwart of grijs; sinds 2006 is hij blauw.'),
+    Q(KL, 1, 'Deze hardhoutsoort groeit in heel Europa en is sterk, zwaar en duurzaam. Daarom wordt hij veel gebruikt voor parketvloeren, trappen en meubels. Om welke boom gaat het?',
+      'Eik', ['eiken', 'eikenhout', 'eikenboom'], b=[FLORA, NAT, WP], z='Winkler Prins op hardhoutsoort of parketvloeren',
+      x='Eikenhout bevat looizuur, dat ijzeren spijkers zwart laat uitslaan.'),
+    Q(KL, 2, 'De gewone muurverf voor binnen is verf op waterbasis. De naam komt van het melksap van de rubberboom, waar de eerste versies van deze verf op gebaseerd waren. Hoe heet deze verf?',
+      'Latex', ['latexverf', 'latexverven'], b=[VD, WP], z='Grote Van Dale op rubberboom of muurverf',
+      x='Moderne latexverf bevat meestal kunststof in plaats van echt rubber.'),
+    Q(KL, 1, 'Houten vloerdelen en laminaat klik je zo in elkaar dat ze naadloos aansluiten. Aan de ene kant zit een uitstekende rand, de messing. Hoe heet de uitsparing aan de andere kant waar die messing in valt?',
+      'Groef', ['groeven', 'messing en groef'], b=[VD], z='Grote Van Dale op messing',
+      x='Messing-en-groefverbinding heet ook wel tand-en-groef.'),
+    Q(KL, 1, 'Waar de muur en de vloer elkaar raken, wordt vaak een strook hout, MDF of kunststof gemonteerd. Die werkt de naad netjes af en beschermt de muur tegen stofzuigers en schoenen. Hoe heet deze strook?',
+      'Plint', ['plinten', 'vloerplint'], b=[VD, WP], z='Grote Van Dale op strook of vloer',
+      x='Een plint onder een zuil of beeld heet ook zo.'),
+    Q(KL, 2, 'Op een buitenlamp of een stopcontact in de badkamer staat vaak een code van twee letters en twee cijfers, bijvoorbeeld 44. Het eerste cijfer zegt hoe goed het apparaat tegen stof is beschermd, het tweede hoe goed tegen water. Welke twee letters staan er voor die cijfers?',
+      'IP', ['ip-code', 'ip code', 'ipcode', 'ip44'], b=[LAPTOP], z='Laptop op badkamer of stopcontact',
+      x='IP staat voor Ingress Protection.'),
+]))
+
 # Vraag 12 is altijd de muziekvraag (zoals in de uitzending).
 for A in AFL:
+    if A.get('vast'): continue
     m = [q for q in A['qs'] if q['c'] == 'Muziek']
     assert len(m) == 1, A['w']
     A['qs'] = [q for q in A['qs'] if q['c'] != 'Muziek'] + m
@@ -1259,7 +1305,7 @@ def hussel(A):
     if best is None: raise SystemExit('kan ' + A['w'] + ' niet husselen')
     A['qs'] = best[1]
 for A in AFL:
-    hussel(A)
+    if not A.get('vast'): hussel(A)
 
 
 ok = True
